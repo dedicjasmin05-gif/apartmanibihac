@@ -45,6 +45,11 @@ function abu_dg_lista() {
     return $c;
 }
 
+function abu_dg_mjesto($e) {
+    $m = trim((string) ($e['mjesto'] ?? '')); $g = trim((string) ($e['grad'] ?? 'Bihać'));
+    return ($m === '' ? $g : (mb_stripos($m, $g) !== false ? $m : $m . ', ' . $g));
+}
+
 function abu_dg_datum($e, $l) {
     $f = function ($d) use ($l) { $t = strtotime($d); return $l === 'en' ? date('j M Y', $t) : date('j. n. Y.', $t); };
     $s = $f($e['pocetak']);
@@ -59,7 +64,7 @@ function abu_dg_schema($e, $l) {
     $start = $e['pocetak'] . (!empty($e['vrijeme']) ? 'T' . $e['vrijeme'] . ':00+01:00' : '');
     $d = array('@context' => 'https://schema.org', '@type' => 'Event', 'name' => $x['naziv'], 'startDate' => $start,
         'eventStatus' => 'https://schema.org/EventScheduled', 'eventAttendanceMode' => 'https://schema.org/OfflineEventAttendanceMode',
-        'location' => array('@type' => 'Place', 'name' => trim(($e['mjesto'] ?? '') . ', ' . ($e['grad'] ?? 'Bihać'), ', '),
+        'location' => array('@type' => 'Place', 'name' => abu_dg_mjesto($e),
             'address' => array('@type' => 'PostalAddress', 'addressLocality' => $e['grad'] ?? 'Bihać', 'addressCountry' => 'BA')),
         'inLanguage' => $l);
     if (!empty($e['kraj'])) { $d['endDate'] = $e['kraj']; }
@@ -82,7 +87,7 @@ add_shortcode('abu_dogadjaji', function ($a) {
     foreach ($lista as $e) {
         $x = isset($e[$l]['naziv']) ? $e[$l] : $e['bs'];
         $h .= '<div class="abu-dg" style="border-top:1px solid rgba(0,0,0,.12);padding:14px 0"><h3 style="margin:0 0 6px">' . esc_html($x['naziv']) . '</h3>'
-            . '<p style="margin:0 0 6px"><strong>' . esc_html($T['kad']) . ':</strong> ' . esc_html(abu_dg_datum($e, $l)) . ' · <strong>' . esc_html($T['gdje']) . ':</strong> ' . esc_html(trim(($e['mjesto'] ?? '') . ', ' . ($e['grad'] ?? 'Bihać'), ', ')) . '</p>'
+            . '<p style="margin:0 0 6px"><strong>' . esc_html($T['kad']) . ':</strong> ' . esc_html(abu_dg_datum($e, $l)) . ' · <strong>' . esc_html($T['gdje']) . ':</strong> ' . esc_html(abu_dg_mjesto($e)) . '</p>'
             . (!empty($x['opis']) ? '<p style="margin:0 0 6px">' . esc_html($x['opis']) . '</p>' : '')
             . '<p style="margin:0"><small>' . (!empty($e['link']) ? '<a href="' . esc_url($e['link']) . '">' . esc_html($T['vise']) . '</a> · ' : '')
             . (!empty($e['izvor']) ? esc_html($T['izvor']) . ': <a href="' . esc_url($e['izvor']) . '" target="_blank" rel="noopener">' . esc_html(wp_parse_url($e['izvor'], PHP_URL_HOST)) . '</a>' : '') . '</small></p></div>';
@@ -147,6 +152,6 @@ add_filter('abu_llms_dodatak', function ($o) {
     $p = get_page_by_path('dogadjaji-bihac');
     if (!$p) { return $o; }
     $o .= "\n## Događaji u Bihaću\n- [Kalendar događaja](" . get_permalink($p) . "): potvrđeni festivali i manifestacije s datumima\n";
-    foreach (array_slice($lista, 0, 10) as $e) { $o .= '- ' . $e['bs']['naziv'] . ' (' . abu_dg_datum($e, 'bs') . ', ' . ($e['mjesto'] ?? '') . ')' . "\n"; }
+    foreach (array_slice($lista, 0, 10) as $e) { $o .= '- ' . $e['bs']['naziv'] . ' (' . abu_dg_datum($e, 'bs') . ', ' . abu_dg_mjesto($e) . ')' . "\n"; }
     return $o;
 });
