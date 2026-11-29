@@ -63,6 +63,9 @@ $forma = function ($klasa) use ($mjesta) {
 <?php // Istaknute vijesti iz turizma (ako ih još nema, opće novosti); pretraga je ispod
 if (function_exists('abu_vijesti_blok')) { $tv = abu_vijesti_blok('turizam', 4, 'Istaknute vijesti iz turizma'); echo $tv ? $tv : abu_vijesti_blok('', 4, 'Novosti iz Bihaća i s Une'); } // phpcs:ignore ?>
 
+<?php // Kako doći autom (animirana karta rute, dodatak apartmani-upiti/kako-doci.php)
+if (function_exists('abu_kd_blok')) { $kd = abu_kd_blok('bs'); if ($kd) { echo '<section class="section section--tight" id="kako-doci"><div class="wrap">' . $kd . '</div></section>'; } } // phpcs:ignore ?>
+
 <section class="find" aria-labelledby="find-h">
   <div class="wrap">
     <p class="eyebrow eyebrow--light">Pretraga</p>
