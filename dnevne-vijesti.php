@@ -86,7 +86,10 @@ add_action('abu_dv_provjeri', function () {
     if ($l !== null) {
         $n = abu_dv_obradi($l);
         update_option('abu_dv_stanje', current_time('mysql') . ': u datoteci ' . count($l) . ', objavljeno sada ' . $n, false);
-        if ($n && function_exists('do_action')) { do_action('litespeed_purge_all'); }
+        // Ne brišemo cijeli cache (Googlebot bi sutradan naišao na prazan cache i 5xx): samo naslovna, rubrike i mape sajta.
+        if ($n && function_exists('do_action')) {
+            foreach (array('/', '/category/vijesti/', '/category/vijesti/vijesti-turizam/', '/vodic/', '/en/news/', '/de/nachrichten/', '/wp-sitemap.xml', '/wp-sitemap-posts-post-1.xml', '/wp-sitemap-posts-page-1.xml', '/llms.txt') as $u) { do_action('litespeed_purge_url', home_url($u)); }
+        }
     }
     delete_transient('abu_dv_lock');
 });
