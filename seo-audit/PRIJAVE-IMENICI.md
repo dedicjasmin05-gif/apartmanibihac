@@ -61,3 +61,80 @@ Pravila: lozinke NE upisuj; prijava, 2FA, CAPTCHA, plaćanje ili ugovor → stan
 4. Bing Places (https://www.bingplaces.com, prijava Microsoft/Google nalogom apartmaniubihacu): napravi unos s podacima iz tačke 1 ili uvezi iz Google Business ako je ponuđeno; zapiši koju potvrdu traži.
 5. Apple Business Connect (https://businessconnect.apple.com): ako je Apple ID već prijavljen u pregledniku, napravi unos; ako traži prijavu – preskoči i zapiši.
 6. Rezultat: 5–10 redaka (šta je urađeno, šta čeka potvrdu, šta je preskočeno i zašto).
+
+## 4. Nacrti e-mailova za linkove i suradnju
+
+Šalje Jasmin Dedić sa apartmaniubihacu@gmail.com. Ništa nije poslano; nacrti su spremni za kopiranje. Bez plaćanja i bez obećanja, svaki e-mail kraći od 150 riječi.
+
+### a) Javna ustanova Nacionalni park Una
+
+- **Kontakt:** obrazac na npuna.ba
+- Napomena (29. 11. 2026.): npuna.ba trenutno javlja „critical error“ (HTTP 500), pa službeni e-mail nije bilo moguće pročitati na stranici. U našim podacima (sadrzaj/izleti.json) stoji info@npuna.com; prije slanja provjeriti na npuna.ba kad stranica proradi.
+
+Predmet: Molba za upis u popis smještaja u blizini NP Una
+
+Poštovani,
+molimo vas da „Apartmani & Vikendice Bihać“ uvrstite među smještaj u blizini Nacionalnog parka Una. Nudimo 19 apartmana i kuća u Bihaću i uz Unu, među njima Vilu Enio u Lohovu, blizu ulaza Lohovo, i kuće uz rijeku u Pritoci i Grmuši.
+O parku redovno pišemo i u vodičima goste upućujemo na vašu službenu stranicu:
+- Nacionalni park Una: https://apartmanibihac.com/2026/11/01/nacionalni-park-una/
+- Štrbački buk, ulaznice i savjeti: https://apartmanibihac.com/2026/11/01/strbacki-buk-ulaznice-i-savjeti/
+- Štrbački buk, izlet iz Bihaća: https://apartmanibihac.com/2026/10/21/strbacki-buk-izlet-iz-bihaca/
+- Martin Brod, plan posjete: https://apartmanibihac.com/2026/10/21/martin-brod-plan-posjete/
+- NP Una ili Plitvice: https://apartmanibihac.com/2026/11/11/np-una-ili-plitvice/
+Ako u tekstovima primijetite netačan podatak, rado ćemo ga ispraviti.
+Web: https://apartmanibihac.com/ , telefon/WhatsApp/Viber: +387 61 591 320.
+
+Lijep pozdrav,
+Jasmin Dedić
+
+### b) Partneri koje preporučujemo u vodičima
+
+Popis (12): prvo rafting kampovi, zatim kajak i restorani. Web i e-mail su prepisani iz naših podataka (sadrzaj/teambuilding.json, restorani.json); na navedenim stranicama provjereno je da partnera spominjemo i linkamo (29. 11. 2026.).
+
+| # | Partner | Web / e-mail (iz naših podataka) | Naša stranica koja ga preporučuje |
+|---|---|---|---|
+| 1 | Una Olympic Rafting | https://unaolympicrafting.com · unaolympicrafting@gmail.com | https://apartmanibihac.com/rafting-na-uni/ (i https://apartmanibihac.com/team-building-bihac/) |
+| 2 | Bijeli Una Rafting (Una-Regata Sport Bijeli) | https://www.bijeli-una-rafting.com · raftingbijeli@gmail.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 3 | Una RC Kiro Rafting | http://www.una-kiro-rafting.com · extreme@una-kiro-rafting.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 4 | Una Pirates | https://unapiratesrafting.com · unapirates@gmail.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 5 | Rafting Una Avant | https://raftingbihac.ba · unaavant.rafting@gmail.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 6 | Rafting Centar Una Aquarius | https://una-aquarius.com · info@una-aquarius.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 7 | Rafting Eko Klub Una-Raft | https://unaraft.com · infounaraft@gmail.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 8 | Una Seni Rafting | https://unasenirafting.com · senad1991.v@gmail.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 9 | Una Aqua Centar / Srce prirode | http://www.una-aqua.com · info@una-aqua.com | https://apartmanibihac.com/rafting-na-uni/ |
+| 10 | Una Kayak Safari | http://www.unakayaksafari.com/ · unakayaksafari@gmail.com | https://apartmanibihac.com/2026/11/10/kajak-kanu-na-uni/ (i https://apartmanibihac.com/team-building-bihac/) |
+| 11 | Čardak na Uni | https://www.cardaknauni.com/ (e-mail nemamo) | https://apartmanibihac.com/restorani-bihac/ (i https://apartmanibihac.com/2026/11/02/10-restorana-uz-unu-koje-preporucujemo/) |
+| 12 | Restoran / Hotel Kostelski buk | http://www.kostelski-buk.com/ (e-mail nemamo) | https://apartmanibihac.com/restorani-bihac/ (i https://apartmanibihac.com/2026/11/02/10-restorana-uz-unu-koje-preporucujemo/) |
+
+Za restorane bez e-maila poruku poslati preko kontakt obrasca na njihovom webu ili Facebook stranice. Sljedeći kandidati s webom: Restoran Mlin (https://mlin.ba/), Amir Fly Fishing (http://www.amirflyfishing.com/, amirflyfishing@gmail.com).
+
+**Predložak (zamijeniti [NAZIV] i [NAŠA STRANICA] iz tabele):**
+
+Predmet: Preporučujemo vas na apartmanibihac.com
+
+Poštovani,
+javljam se iz Apartmani & Vikendice Bihać. Na našoj stranici [NAŠA STRANICA] preporučujemo [NAZIV] gostima koji dolaze u Bihać, s linkom na vaš web.
+Ako vam odgovara, bilo bi nam drago da i vi na svojoj stranici dodate link na https://apartmanibihac.com/, na primjer kao „smještaj za vaše goste“. Imamo 19 apartmana i kuća u Bihaću i uz Unu, od manjih apartmana do kuća za grupe do 20 osoba.
+Vas u svakom slučaju zadržavamo na našoj stranici. Ako želite da nešto ispravimo ili dopunimo, javite nam.
+Ne tražimo nikakvo plaćanje i nema nikakve obaveze.
+
+Lijep pozdrav,
+Jasmin Dedić
++387 61 591 320 (telefon, WhatsApp, Viber)
+
+### c) Lokalni portali
+
+- **krajina.ba:** info@krajina.ba (redakcija), marketing@krajina.ba – sa stranice krajina.ba
+- **radiobihac.com:** desk@radiobihac.com, info@radiobihac.com – sa stranice https://www.radiobihac.com/sadrzaj/kontakt/7
+- **bihac.org** (Grad Bihać): kabinet@bihac.org – opšti kontakt s naslovne stranice; po mogućnosti tražiti kontakt službe za informisanje
+
+Predmet: Prijedlog sadržaja: „Bihać ove sedmice“ i vodiči o Uni
+
+Poštovani,
+na apartmanibihac.com svake sedmice objavljujemo pregled „Bihać ove sedmice“ (događaji, vrijeme, saobraćaj i granica), a uz to vodiče o NP Una, kupanju, raftingu i zimi u Bihaću, na bosanskom, engleskom i njemačkom. Primjer: https://apartmanibihac.com/2026/11/16/bihac-ove-sedmice-16-22-novembar-2026/
+Ako vam je sadržaj koristan, slobodno preuzmite dijelove ili cijele tekstove, uz navođenje izvora i link na izvorni članak.
+Ovo je samo prijedlog, bez ikakvih finansijskih uslova. Ako vam odgovara neki drugi oblik saradnje, rado ćemo se dogovoriti.
+
+Lijep pozdrav,
+Jasmin Dedić
+apartmaniubihacu@gmail.com, +387 61 591 320
