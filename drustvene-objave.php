@@ -218,3 +218,22 @@ function abu_dr_admin() {
     }
     echo '</tbody></table></div>';
 }
+
+/** Samopopravka: jednom dnevno ponovi Instagram objavu za članke iz zadnja 3 dana kojima je IG pao (npr. timeout), najviše 2. */
+add_action('init', function () {
+    if (!wp_next_scheduled('abu_dr_popravi')) { wp_schedule_event(time() + 3600, 'daily', 'abu_dr_popravi'); }
+});
+add_action('abu_dr_popravi', function () {
+    $o = abu_meta_opt();
+    if (empty($o['auto']) || !$o['token'] || !$o['ig_id']) { return; }
+    $n = 0;
+    foreach (get_posts(array('post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 15, 'date_query' => array(array('after' => '3 days ago')))) as $p) {
+        if ($n >= 2) { break; }
+        if (get_post_meta($p->ID, '_abu_ig_id', true) || !get_post_meta($p->ID, '_abu_ig_greska', true)) { continue; }
+        $pok = (int) get_post_meta($p->ID, '_abu_ig_pokusaji', true);
+        if ($pok >= 2) { continue; }
+        update_post_meta($p->ID, '_abu_ig_pokusaji', $pok + 1);
+        abu_dr_objavi_jedan($p->ID, 'ig');
+        $n++;
+    }
+});
