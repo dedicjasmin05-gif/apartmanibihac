@@ -150,6 +150,7 @@ function abu_meta_fields() {
         'vlasnik_tel'    => array('Vlasnik — mobitel (+387…)', 'text'),
         'mjesto'         => array('Mjesto', 'text'),
         'adresa'         => array('Adresa (šalje se gostu tek nakon uplate)', 'text'),
+        'koordinate'     => array('Koordinate za kartu „Kako doći“ (lat, lng iz Google Maps, npr. 44.8111, 15.8772)', 'text'),
         'kapacitet'      => array('Kapacitet (osoba)', 'number'),
         'cijena'         => array('Cijena po noći (€)', 'number'),
         'min_noci'       => array('Minimalno noćenja', 'number'),
@@ -990,3 +991,4 @@ require_once __DIR__ . '/grafike.php';
 require_once __DIR__ . '/vijesti-jezici.php';
 require_once __DIR__ . '/sigurnost.php';
 require_once __DIR__ . '/objekti-udaljenosti.php';
+require_once __DIR__ . '/kako-doci.php';
