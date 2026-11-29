@@ -79,7 +79,7 @@ function abu_vijesti_blok($kat = '', $broj = 4, $naslov = 'Novosti') {
     $h = '<section class="news" aria-label="' . esc_attr($naslov) . '"><div class="wrap"><div class="section__head"><div><p class="eyebrow">Novosti</p><h2 class="h2">' . esc_html($naslov) . '</h2></div>'
         . '<a class="link" href="' . esc_url(home_url($kat ? '/category/vijesti/vijesti-' . $kat . '/' : '/vodic/')) . '">Sve novosti →</a></div><div class="news__grid">';
     foreach ($p as $i => $x) {
-        $img = get_the_post_thumbnail($x, $i === 0 ? 'ab-wide' : 'ab-card', array('loading' => 'lazy', 'alt' => ''));
+        $img = get_the_post_thumbnail($x, $i === 0 ? 'ab-wide' : 'ab-card', array('loading' => 'lazy', 'alt' => wp_strip_all_tags(get_the_title($x))));
         $h .= '<article class="news__item"><span class="news__img">' . $img . '</span><div class="news__b"><p class="news__cat">' . esc_html(abu_vijesti_kat_ime($x->ID)) . '</p>'
             . '<h3 class="news__t"><a href="' . esc_url(get_permalink($x)) . '">' . esc_html(get_the_title($x)) . '</a></h3>'
             . ($i === 0 ? '<p class="news__e">' . esc_html(get_the_excerpt($x)) . '</p>' : '')
