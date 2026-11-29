@@ -13,7 +13,7 @@ $opis = function ($e) use ($l) {
 };
 $opcija = function ($ime_polja, $e, $vrijednost = '') use ($opis) {
     $ids = function_exists('abu_vodic_slike_ids') ? abu_vodic_slike_ids($e) : array();
-    $img = $ids ? wp_get_attachment_image($ids[0], 'thumbnail', false, array('loading' => 'lazy', 'alt' => '')) : esc_html(mb_substr($e['ime'], 0, 1));
+    $img = $ids ? wp_get_attachment_image($ids[0], 'thumbnail', false, array('loading' => 'lazy', 'alt' => $e['ime'])) : esc_html(mb_substr($e['ime'], 0, 1));
     $v = $vrijednost ? $vrijednost : $e['ime'];
     return '<label class="tbo"><input type="checkbox" name="' . esc_attr($ime_polja) . '[]" value="' . esc_attr($v) . '"><span class="tbo__img">' . $img . '</span><span><b>' . esc_html($e['ime']) . '</b><small>' . esc_html($opis($e)) . '</small></span></label>';
 };
