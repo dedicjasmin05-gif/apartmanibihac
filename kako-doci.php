@@ -13,29 +13,37 @@ function abu_kd_t($l) {
     $t = array(
         'bs' => array('h' => 'Kako doći do Bihaća autom', 'hO' => 'Kako doći do objekta %s', 'lead' => 'Odaberite odakle dolazite: ruta, mjesta usput, granica, kilometri i vrijeme vožnje.',
             'od' => 'od ukupno', 'voz' => 'vožnje, bez pauza', 'pol' => 'polazak', 'oko' => 'oko %d km', 'gr' => 'Granični prijelaz Izačić (HR/BiH)', 'grE' => 'pasoš ili lična karta; u sezoni moguće čekanje',
-            'cilj' => 'stigli ste, dobrodošli', 'opet' => 'Vozi ponovo', 'gm' => 'Otvori u Google Maps', 'izvor' => 'Ruta i vrijeme: OpenStreetMap (OSRM), bez gužvi na granici. Karta © OpenStreetMap suradnici.', 'granica' => 'Izačić (granica)', 'hr' => 'HRVATSKA', 'ba' => 'BOSNA I HERCEGOVINA', 'odakle' => 'Odakle dolazite'),
+            'cilj' => 'stigli ste, dobrodošli', 'opet' => 'Vozi ponovo', 'gm' => 'Otvori u Google Maps', 'izvor' => 'Ruta i vrijeme: OpenStreetMap (OSRM), bez gužvi na granici. Karta © OpenStreetMap suradnici.', 'granica' => 'Izačić (granica)', 'hr' => 'HRVATSKA', 'ba' => 'BOSNA I HERCEGOVINA', 'odakle' => 'Odakle dolazite', 'h1r' => 'Karta rute: %s – %s', 'lead1' => 'Auto vozi cijelu rutu: mjesta usput, granica, kilometri i vrijeme vožnje.', 'si' => 'SLOVENIJA', 'at' => 'AUSTRIJA', 'de' => 'NJEMAČKA'),
         'en' => array('h' => 'How to get to Bihać by car', 'hO' => 'How to get to %s', 'lead' => 'Choose where you are coming from: route, places on the way, border, distance and driving time.',
             'od' => 'of', 'voz' => 'driving, without breaks', 'pol' => 'start', 'oko' => 'about %d km', 'gr' => 'Izačić border crossing (HR/BiH)', 'grE' => 'passport or ID card; queues possible in summer',
-            'cilj' => 'you have arrived, welcome', 'opet' => 'Drive again', 'gm' => 'Open in Google Maps', 'izvor' => 'Route and time: OpenStreetMap (OSRM), border waiting not included. Map © OpenStreetMap contributors.', 'granica' => 'Izačić (border)', 'hr' => 'CROATIA', 'ba' => 'BOSNIA AND HERZEGOVINA', 'odakle' => 'Where are you coming from'),
+            'cilj' => 'you have arrived, welcome', 'opet' => 'Drive again', 'gm' => 'Open in Google Maps', 'izvor' => 'Route and time: OpenStreetMap (OSRM), border waiting not included. Map © OpenStreetMap contributors.', 'granica' => 'Izačić (border)', 'hr' => 'CROATIA', 'ba' => 'BOSNIA AND HERZEGOVINA', 'odakle' => 'Where are you coming from', 'h1r' => 'Route map: %s – %s', 'lead1' => 'Watch the whole drive: places on the way, border, distance and driving time.', 'si' => 'SLOVENIA', 'at' => 'AUSTRIA', 'de' => 'GERMANY'),
         'de' => array('h' => 'Anreise nach Bihać mit dem Auto', 'hO' => 'Anreise zu %s', 'lead' => 'Wählen Sie Ihren Startort: Route, Orte unterwegs, Grenze, Kilometer und Fahrzeit.',
             'od' => 'von', 'voz' => 'Fahrzeit, ohne Pausen', 'pol' => 'Start', 'oko' => 'ca. %d km', 'gr' => 'Grenzübergang Izačić (HR/BiH)', 'grE' => 'Reisepass oder Personalausweis; im Sommer Wartezeiten möglich',
-            'cilj' => 'Sie sind angekommen, willkommen', 'opet' => 'Nochmal fahren', 'gm' => 'In Google Maps öffnen', 'izvor' => 'Route und Zeit: OpenStreetMap (OSRM), ohne Wartezeit an der Grenze. Karte © OpenStreetMap-Mitwirkende.', 'granica' => 'Izačić (Grenze)', 'hr' => 'KROATIEN', 'ba' => 'BOSNIEN UND HERZEGOWINA', 'odakle' => 'Woher kommen Sie'),
+            'cilj' => 'Sie sind angekommen, willkommen', 'opet' => 'Nochmal fahren', 'gm' => 'In Google Maps öffnen', 'izvor' => 'Route und Zeit: OpenStreetMap (OSRM), ohne Wartezeit an der Grenze. Karte © OpenStreetMap-Mitwirkende.', 'granica' => 'Izačić (Grenze)', 'hr' => 'KROATIEN', 'ba' => 'BOSNIEN UND HERZEGOWINA', 'odakle' => 'Woher kommen Sie', 'h1r' => 'Routenkarte: %s – %s', 'lead1' => 'Die ganze Fahrt: Orte unterwegs, Grenze, Kilometer und Fahrzeit.', 'si' => 'SLOWENIEN', 'at' => 'ÖSTERREICH', 'de' => 'DEUTSCHLAND'),
     );
     return isset($t[$l]) ? $t[$l] : $t['bs'];
 }
 
 function abu_kd_polazista() {
-    return array(
-        'zg' => array('Zagreb', 15.9819, 45.8150), 'st' => array('Split', 16.4402, 43.5081), 'sa' => array('Sarajevo', 18.4131, 43.8563),
-        'ca' => array('Cazin', 15.9431, 44.9667),
+    $p = array(
+        'zagreb' => array('Zagreb', 15.9819, 45.8150), 'split' => array('Split', 16.4402, 43.5081), 'sarajevo' => array('Sarajevo', 18.4131, 43.8563),
+        'ljubljana' => array('Ljubljana', 14.5058, 46.0569), 'bec' => array('Beč', 16.3738, 48.2082), 'graz' => array('Graz', 15.4395, 47.0707),
+        'munchen' => array('München', 11.5820, 48.1351), 'rijeka' => array('Rijeka', 14.4422, 45.3271), 'zadar' => array('Zadar', 15.2314, 44.1194),
+        'banjaluka' => array('Banja Luka', 17.1910, 44.7722), 'karlovac' => array('Karlovac', 15.5547, 45.4929), 'plitvice' => array('Plitvice', 15.6216, 44.8805),
+        'cazin' => array('Cazin', 15.9431, 44.9667),
     );
+    $p['zg'] = $p['zagreb']; $p['st'] = $p['split']; $p['sa'] = $p['sarajevo']; $p['ca'] = $p['cazin'];
+    return $p;
 }
 function abu_kd_mjesta() {
-    return array('Karlovac' => array(15.5547, 45.4929), 'Slunj' => array(15.585, 45.115), 'Knin' => array(16.197, 44.041), 'Gračac' => array(15.846, 44.299),
-        'Benkovac' => array(15.61, 44.03), 'Udbina' => array(15.77, 44.53), 'Korenica' => array(15.706, 44.744), 'Gospić' => array(15.375, 44.546),
-        'Banja Luka' => array(17.191, 44.772), 'Jajce' => array(17.27, 44.342), 'Ključ' => array(16.776, 44.533), 'Sanski Most' => array(16.667, 44.766),
-        'Bosanska Krupa' => array(16.155, 44.883), 'Travnik' => array(17.666, 44.226), 'Zenica' => array(17.907, 44.201), 'Bosanski Petrovac' => array(16.37, 44.55),
-        'Kulen Vakuf' => array(15.95, 44.56), 'Cazin' => array(15.9431, 44.9667));
+    return array('Karlovac' => array(15.5547, 45.4929), 'Slunj' => array(15.585, 45.115), 'Rakovica' => array(15.645, 44.995), 'Plitvička jezera' => array(15.6216, 44.8805),
+        'Korenica' => array(15.706, 44.744), 'Udbina' => array(15.77, 44.53), 'Gračac' => array(15.846, 44.299), 'Knin' => array(16.197, 44.041), 'Gospić' => array(15.375, 44.546),
+        'Otočac' => array(15.237, 44.869), 'Ogulin' => array(15.226, 45.266), 'Delnice' => array(14.80, 45.40), 'Zagreb' => array(15.9819, 45.815), 'Ljubljana' => array(14.5058, 46.0569),
+        'Novo Mesto' => array(15.169, 45.80), 'Maribor' => array(15.645, 46.554), 'Graz' => array(15.4395, 47.0707), 'Villach' => array(13.85, 46.61), 'Jesenice' => array(14.06, 46.43),
+        'Ptuj' => array(15.87, 46.42), 'Rijeka' => array(14.4422, 45.3271), 'Zadar' => array(15.2314, 44.1194), 'Benkovac' => array(15.61, 44.03), 'Šibenik' => array(15.89, 43.735),
+        'Drniš' => array(16.155, 43.862), 'Banja Luka' => array(17.191, 44.772), 'Prijedor' => array(16.714, 44.98), 'Sanski Most' => array(16.667, 44.766), 'Ključ' => array(16.776, 44.533),
+        'Bosanski Petrovac' => array(16.37, 44.55), 'Bosanska Krupa' => array(16.155, 44.883), 'Jajce' => array(17.27, 44.342), 'Travnik' => array(17.666, 44.226),
+        'Mrkonjić Grad' => array(17.083, 44.417), 'Kulen Vakuf' => array(15.95, 44.56), 'Cazin' => array(15.9431, 44.9667));
 }
 
 /** RDP pojednostavljenje linije [[lon,lat],...]. */
@@ -96,7 +104,7 @@ function abu_kd_koord($oid) {
     return array((float) $m[2], (float) $m[1]);
 }
 
-function abu_kd_blok($l, $oid = 0) {
+function abu_kd_blok($l, $oid = 0, $od = '') {
     $t = abu_kd_t($l);
     $do = array(15.8708, 44.8169); $ime = 'Bihać'; $kljucevi = array('zg', 'st', 'sa');
     if ($oid) {
@@ -104,10 +112,12 @@ function abu_kd_blok($l, $oid = 0) {
         if (!$k) { return ''; }
         $do = $k; $ime = get_the_title($oid); $kljucevi = array('zg', 'sa', 'ca');
     }
+    if ($od !== '') { $kljucevi = array_values(array_intersect(array_map('trim', explode(',', strtolower($od))), array_keys(abu_kd_polazista()))); }
+    $jedna = count($kljucevi) === 1;
     $P = abu_kd_polazista(); $rute = array();
     foreach ($kljucevi as $k) {
         $r = abu_kd_ruta(array($P[$k][1], $P[$k][2]), $do);
-        if ($r) { $r['ime'] = $P[$k][0]; $rute[] = $r; }
+        if ($r) { $r['ime'] = $P[$k][0]; if (!$oid) { $r['pts'] = abu_kd_rdp($r['pts'], $r['km'] > 200 ? 0.0008 : 0.0003); } $rute[] = $r; }
     }
     if (!$rute) { return ''; }
     $f = __DIR__ . '/sadrzaj/karta-granice.json';
@@ -117,19 +127,20 @@ function abu_kd_blok($l, $oid = 0) {
     $h = '';
     if ($prvi) {
         $prvi = false;
-        $h .= '<script>window.ABU_KD_GR=' . (is_readable($f) ? file_get_contents($f) : '{}') . ';</script>' . abu_kd_css() . abu_kd_js();
+        $h .= '<script>window.ABU_KD_GRU=' . wp_json_encode(plugins_url('sadrzaj/karta-granice.json', __FILE__) . '?v=' . (is_readable($f) ? filemtime($f) : 0)) . ';</script>' . abu_kd_css() . abu_kd_js();
     }
-    $naslov = $oid ? sprintf($t['hO'], $ime) : $t['h'];
-    return $h . '<section class="abu-kd" data-kd="' . esc_attr(wp_json_encode($data)) . '"><h2>' . esc_html($naslov) . '</h2><p class="abu-kd-lead">' . esc_html($t['lead']) . '</p>'
+    $naslov = $oid ? sprintf($t['hO'], $ime) : ($jedna && $rute ? sprintf($t['h1r'], $rute[0]['ime'], $ime) : $t['h']);
+    $lead = $jedna ? $t['lead1'] : $t['lead'];
+    return $h . '<section class="abu-kd" data-kd="' . esc_attr(wp_json_encode($data)) . '"><h2>' . esc_html($naslov) . '</h2><p class="abu-kd-lead">' . esc_html($lead) . '</p>'
         . '<div class="abu-kd-signs" role="group" aria-label="' . esc_attr($t['odakle']) . '"></div><div class="abu-kd-grid"><div class="abu-kd-fig"><svg role="img" aria-label="' . esc_attr($naslov) . '"></svg></div>'
         . '<aside class="abu-kd-card" aria-live="polite"><div class="abu-kd-nums"><div><b class="kd-km">0 km</b><small>' . esc_html($t['od']) . ' <span class="kd-kmt"></span></small></div><div><b class="kd-tm">0 min</b><small>' . esc_html($t['voz']) . '</small></div></div>'
         . '<ol class="kd-via"></ol><div class="abu-kd-row"><button type="button" class="abu-kd-btn kd-opet">' . esc_html($t['opet']) . '</button><a class="abu-kd-btn p kd-gm" target="_blank" rel="noopener" href="' . esc_url($data['gm']) . '">' . esc_html($t['gm']) . '</a></div></aside></div>'
         . '<p class="abu-kd-note">' . esc_html($t['izvor']) . '</p></section>';
 }
 add_shortcode('abu_kako_doci', function ($a) {
-    $a = shortcode_atts(array('lang' => '', 'objekt' => 0), $a);
+    $a = shortcode_atts(array('lang' => '', 'objekt' => 0, 'od' => ''), $a);
     $l = in_array($a['lang'], array('bs', 'en', 'de'), true) ? $a['lang'] : (function_exists('abu_jezik_stranice') && abu_jezik_stranice() ? abu_jezik_stranice() : 'bs');
-    return abu_kd_blok($l, (int) $a['objekt']);
+    return abu_kd_blok($l, (int) $a['objekt'], (string) $a['od']);
 });
 
 /** Naslovnica (bs) i početne /en/ i /de/: blok iza sadržaja. Objekt (bs i prijevod): blok iza opisa. */
@@ -172,10 +183,14 @@ function path(a){return a.map(function(p,i){var q=P(p);return (i?'L':'M')+q[0].t
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function init(el){
- var D=JSON.parse(el.dataset.kd),T=D.t,svg=el.querySelector('svg'),GR=window.ABU_KD_GR||{};
+ var D=JSON.parse(el.dataset.kd),T=D.t,svg=el.querySelector('svg');
+ gr().then(function(GR){init2(el,D,T,svg,GR);});
+}
+var grP=null;function gr(){if(!grP)grP=(window.fetch?fetch(window.ABU_KD_GRU).then(function(r){return r.json();}).catch(function(){return {};}):Promise.resolve({}));return grP;}
+function init2(el,D,T,svg,GR){
  var g='',fills={HRV:'var(--kd-hr)',BIH:'var(--kd-ba)'};
  for(var k in GR) GR[k].forEach(function(r){g+='<path d="'+path(r)+'Z" style="fill:'+(fills[k]||'var(--kd-hr)')+'" stroke="var(--kd-line)" stroke-width="0.6" vector-effect="non-scaling-stroke"/>';});
- [[T.hr,15.25,45.2],[T.ba,17.4,44.55]].forEach(function(c){var q=P([c[1],c[2]]);g+='<text class="cn" x="'+q[0]+'" y="'+q[1]+'" text-anchor="middle">'+esc(c[0])+'</text>';});
+ [[T.hr,15.25,45.2],[T.ba,17.4,44.55],[T.si,14.75,46.25],[T.at,14.6,47.35],[T.de,11.9,48.55]].forEach(function(c){var q=P([c[1],c[2]]);g+='<text class="cn" x="'+q[0]+'" y="'+q[1]+'" text-anchor="middle">'+esc(c[0])+'</text>';});
  g+='<g class="tl"></g><g class="o"></g><path class="gh" fill="none" stroke="var(--kd-line)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path class="rt" fill="none" stroke="var(--kd-car)" stroke-linecap="round" stroke-linejoin="round"/><g class="pi"></g><g class="car"></g>';
  svg.innerHTML=g;
  var q=function(s){return el.querySelector(s);},cur=0,raf=0,vb=null;
@@ -233,6 +248,7 @@ function init(el){
   })(t0);});
  }
  q('.abu-kd-signs').innerHTML=D.rute.map(function(r,i){return '<button type="button" data-i="'+i+'" aria-pressed="false">'+esc(r.ime)+'<span>'+r.km+' km</span></button>';}).join('');
+ if(D.rute.length<2)q('.abu-kd-signs').style.display='none';
  q('.abu-kd-signs').addEventListener('click',function(e){var b=e.target.closest('button');if(b)select(+b.dataset.i);});
  q('.kd-opet').addEventListener('click',function(){vb=null;select(cur);});
  var ok=false,start=function(){if(!ok){ok=true;select(0);}};
