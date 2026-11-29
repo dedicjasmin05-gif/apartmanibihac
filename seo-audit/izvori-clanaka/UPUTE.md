@@ -57,3 +57,6 @@ Svaka nova vijest (dnevna i sedmična) ide na tri jezika i mora biti spremna za 
   (ASCII, s „bihac“ gdje prirodno), naslov ≤ 60, izvod 120–155, poveznice na EN/DE stranice (seo/parovi.json, /en/stays/, /de/unterkuenfte/,
   /en/guide/, /de/reisefuehrer/), izvor na kraju („Source:“ / „Quelle:“). Datumi: „14 November 2026“ / „14. November 2026“.
 - Web sam napravi /en/news/<slug>/ i /de/nachrichten/<slug>/, hreflang između sve tri verzije, NewsArticle schema, sliku s logom i IndexNow.
+
+## Unutarnje poveznice (29. 11. 2026.)
+Na članke uvijek linkaj PUNU adresu s datumom (npr. https://apartmanibihac.com/2026/11/10/zima-u-bihacu/), nikad kratku (/zima-u-bihacu/), jer kratka ide preko preusmjeravanja. Adrese uzmi iz https://apartmanibihac.com/wp-sitemap-posts-post-1.xml.

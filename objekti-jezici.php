@@ -148,9 +148,9 @@ add_filter('wp_sitemaps_posts_query_args', function ($a, $tip) {
     return $a;
 }, 11, 2);
 
-/** Forma upita i kalendar: ove stranice nikad u cache. */
+/** Forma upita i kalendar: stranice objekata na jeziku idu u cache na 1 sat (cache.php). */
 add_action('template_redirect', function () {
-    if (abu_oj_tekuca()) { do_action('litespeed_control_set_nocache', 'apartmani-upiti: objekt na jeziku, forma upita'); }
+    // cache 1 h za stranice objekata na jeziku: vidi cache.php
 }, 1);
 
 /** [abu_galerija id=""]: fotografije objekta (istaknuta + priložene), klik otvara punu veličinu. */
