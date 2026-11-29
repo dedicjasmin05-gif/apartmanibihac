@@ -225,6 +225,7 @@ add_shortcode('abu_vijesti_jezik', function ($a) {
     if (!$p) { return ''; }
     $h = '<ul class="abu-vodici">';
     foreach ($p as $x) {
+        if (abu_vj_siroce($x->ID)) { continue; } // skinut original = prijevod daje 410/301, ne prikazivati
         $h .= '<li><a href="' . esc_url(get_permalink($x)) . '"><strong>' . esc_html($x->post_title) . '</strong></a> <small>' . esc_html(get_the_date('j. n. Y.', $x)) . '</small>'
             . ($x->post_excerpt ? '<br>' . esc_html($x->post_excerpt) : '') . '</li>';
     }
