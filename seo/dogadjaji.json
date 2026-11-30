@@ -1,5 +1,28 @@
 [
   {
+    "id": "hack-the-future-2026-cazin",
+    "pocetak": "2026-12-11",
+    "kraj": "2026-12-12",
+    "vrijeme": "09:30",
+    "mjesto": "Velika sala JU Centar za kulturu i turizam Cazin",
+    "grad": "Cazin",
+    "izvor": "https://bihacdanas.ba/najave/hack-the-future-2026-cazin-konferencija/",
+    "provjereno": "2026-11-30",
+    "bs": {
+      "naziv": "Konferencija Hack the Future 2026",
+      "opis": "Konferencija o nauci, tehnologiji i inovacijama povodom Dana nauke: registracija u 9.30, otvaranje u 10 sati, predavanja i paneli do 16.10. Drugi dan posjeta Tehničkom muzeju Nikola Tesla u Zagrebu. Prijave na hackthefuture.ba."
+    },
+    "en": {
+      "naziv": "Hack the Future 2026 conference",
+      "opis": "A science, technology and innovation conference for the Day of Science: registration at 9:30, opening at 10:00, talks and panels until 16:10. Day two is a visit to the Nikola Tesla Technical Museum in Zagreb. Sign-up at hackthefuture.ba."
+    },
+    "de": {
+      "naziv": "Konferenz Hack the Future 2026",
+      "opis": "Konferenz zu Wissenschaft, Technologie und Innovation zum Tag der Wissenschaft: Registrierung um 9.30 Uhr, Eröffnung um 10 Uhr, Vorträge und Panels bis 16.10 Uhr. Am zweiten Tag Besuch im Technischen Museum Nikola Tesla in Zagreb. Anmeldung über hackthefuture.ba."
+    },
+    "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
+  },
+  {
     "id": "bozicni-koncert-radujte-se-narodi-2026",
     "pocetak": "2026-12-19",
     "kraj": "2026-12-19",
@@ -88,6 +111,29 @@
     "de": {
       "naziv": "Winter Park Bihać 2026",
       "opis": "Neun Tage Neujahrsfestival auf dem Stadtplatz mit einem Konzert an jedem Abend, eröffnet von Divlje jagode am 24. Dezember und beendet von Galija am 1. Januar. Veranstalter sind die Stadt Bihać, der Tourismusverband Bihać und das Kulturzentrum Bihać."
+    },
+    "link": "https://apartmanibihac.com/2026/11/16/winter-park-bihac-2026-program-po-danima/"
+  },
+  {
+    "id": "bihacka-novogodisnja-petica-2026",
+    "pocetak": "2026-12-27",
+    "kraj": "2026-12-27",
+    "vrijeme": "11:00",
+    "mjesto": "Pješačka zona – Zimski park",
+    "grad": "Bihać",
+    "izvor": "https://gb3timing.com/dogadjaj/6-bihacka-novogodisnja-petica",
+    "provjereno": "2026-11-30",
+    "bs": {
+      "naziv": "6. Bihaćka novogodišnja petica",
+      "opis": "Utrka na 5 km kroz centar Bihaća sa startom i ciljem u Zimskom parku u 11 sati. Besplatna dječija utrka na 600 i 1.200 m počinje u 12.30. Prijave preko GB3 timinga."
+    },
+    "en": {
+      "naziv": "6th Bihać New Year 5K",
+      "opis": "A 5 km road race through central Bihać, starting and finishing at the Winter Park at 11:00. A free children's race over 600 and 1,200 m starts at 12:30. Entries via GB3 Timing."
+    },
+    "de": {
+      "naziv": "6. Bihaćer Neujahrslauf",
+      "opis": "Ein 5-km-Lauf durch die Innenstadt von Bihać mit Start und Ziel im Winter Park um 11 Uhr. Um 12.30 Uhr folgt ein kostenloser Kinderlauf über 600 und 1.200 m. Anmeldung über GB3 Timing."
     },
     "link": "https://apartmanibihac.com/2026/11/16/winter-park-bihac-2026-program-po-danima/"
   },
