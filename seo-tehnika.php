@@ -174,7 +174,7 @@ add_action('wp_head', function () {
 
 /** 9a. /vodic/ (stranica s popisom članaka): WordPress za nju ne ispisuje canonical ni meta opis. */
 add_action('wp_head', function () {
-    if (!is_home() || is_front_page() || (function_exists('abu_seo_plugin') && abu_seo_plugin())) { return; }
+    if (!is_home() || is_front_page() || get_query_var('ab_smjestaj') || (function_exists('abu_seo_plugin') && abu_seo_plugin())) { return; } // /smjestaj/ (pretraga) nije /vodic/
     $pid = (int) get_option('page_for_posts');
     if (!$pid) { return; }
     $opis = trim(wp_strip_all_tags(get_post_field('post_excerpt', $pid)));
