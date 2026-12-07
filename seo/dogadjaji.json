@@ -23,6 +23,52 @@
     "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
   },
   {
+    "id": "koncert-dzenan-rakic-adna-saric-swiss-plus-2026",
+    "pocetak": "2026-12-12",
+    "kraj": "2026-12-12",
+    "vrijeme": "20:00",
+    "mjesto": "Swiss plus",
+    "grad": "Bihać",
+    "izvor": "https://bihacdanas.ba/najave/bihac-ove-sedmice-dogadjaji-i-servisne-info/",
+    "provjereno": "2026-12-07",
+    "bs": {
+      "naziv": "Koncert: Dženan Rakić i Adna Šarić",
+      "opis": "Subotnji koncert Dženana Rakića i Adne Šarić u Swiss plusu u Bihaću, s početkom u 20 sati. Ulaz i rezervacije provjerite kod organizatora."
+    },
+    "en": {
+      "naziv": "Concert: Dženan Rakić and Adna Šarić",
+      "opis": "A Saturday concert by singers Dženan Rakić and Adna Šarić at Swiss plus in Bihać, starting at 20:00. Check entry and table bookings with the venue."
+    },
+    "de": {
+      "naziv": "Konzert: Dženan Rakić und Adna Šarić",
+      "opis": "Samstagskonzert von Dženan Rakić und Adna Šarić im Swiss plus in Bihać, Beginn 20 Uhr. Eintritt und Reservierung bitte beim Veranstalter erfragen."
+    },
+    "link": "https://apartmanibihac.com/2026/11/02/gdje-izaci-u-bihacu-vodic-kroz-barove-i-klubove/"
+  },
+  {
+    "id": "tamburaski-sastav-bedem-swiss-plus-2026",
+    "pocetak": "2026-12-18",
+    "kraj": "2026-12-18",
+    "vrijeme": "",
+    "mjesto": "Swiss plus",
+    "grad": "Bihać",
+    "izvor": "https://bihacdanas.ba/najave/bihac-ove-sedmice-dogadjaji-i-servisne-info/",
+    "provjereno": "2026-12-07",
+    "bs": {
+      "naziv": "Koncert tamburaškog sastava Bedem",
+      "opis": "Tamburaški sastav Bedem nastupa u Swiss plusu u Bihaću. Za početak su navedeni različiti termini (20 ili 21 sat), pa vrijeme potvrdite kod organizatora."
+    },
+    "en": {
+      "naziv": "Tamburica band Bedem in concert",
+      "opis": "The tamburica band Bedem plays at Swiss plus in Bihać. Listings give different start times (20:00 or 21:00), so confirm with the venue."
+    },
+    "de": {
+      "naziv": "Konzert der Tamburica-Band Bedem",
+      "opis": "Die Tamburica-Band Bedem spielt im Swiss plus in Bihać. Für den Beginn werden unterschiedliche Zeiten genannt (20 oder 21 Uhr), bitte beim Veranstalter bestätigen."
+    },
+    "link": "https://apartmanibihac.com/2026/11/02/gdje-izaci-u-bihacu-vodic-kroz-barove-i-klubove/"
+  },
+  {
     "id": "bozicni-koncert-radujte-se-narodi-2026",
     "pocetak": "2026-12-19",
     "kraj": "2026-12-19",
