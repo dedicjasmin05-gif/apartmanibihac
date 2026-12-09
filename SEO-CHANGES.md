@@ -145,3 +145,10 @@ Rezultat provjere u 20 točaka: `seo-audit/provjera-2026-11-12.txt` (20/20). Cij
 SEO je 100 na svim stranicama. Mjereno na drugom računalu nego MAG, pa brojke nisu potpuno usporedive.
 
 **Naslovi:** dulji od 60 znakova bilo ih je 20, sada su 2 (naslovi samih članaka). Nema duplih naslova, duplih opisa ni duplih H1. 183/183 URL-a vraća 200.
+
+## 29. 11. 2026.: stare adrese smještaja i canonical na /smjestaj/
+
+- **Problem (Search Console, zadnja 3 mjeseca):** stare adrese `/ponuda-vikendica/` (453 prikaza, 11 klikova), `/ponuda/`, `/apartmani/`, `/vikendice/` … vodile su 301 na `/smjestaj/`, a ta stranica je pretraga s `noindex`. Snaga starih adresa se gubila.
+- **Popravak `preusmjeravanja.php`:** vikendice → `/vikendice-na-uni/`, apartmani → `/apartmani-bihac/`, ostalo → `/smjestaj-bihac/` (sve indeksirane). Dodano: `vikendice-bihac`, `apartmani-u-bihacu`, `gdje-jesti-u-bihacu`.
+- **Popravak `seo-tehnika.php` (9a):** `/smjestaj/` je ispisivao canonical `https://apartmanibihac.com/vodic/` i opis vodiča. Blok se sada preskače za pretragu (`ab_smjestaj`).
+- www → bez www i http → https već su ispravni (301), ne treba mijenjati.
