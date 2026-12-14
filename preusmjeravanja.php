@@ -4,15 +4,19 @@ if (!defined('ABSPATH')) { exit; }
 
 function abu_stare_adrese() {
     return array(
-        'ponuda'             => '/smjestaj/',
-        'ponuda-vikendica'   => '/smjestaj/',
-        'ponuda-apartmana'   => '/smjestaj/?mjesto=Biha%C4%87',
-        'apartmani'          => '/smjestaj/?mjesto=Biha%C4%87',
-        'vikendice'          => '/smjestaj/',
-        'smjestaj-bihac'     => '/smjestaj/',
-        'properties'         => '/smjestaj/',
-        'property'           => '/smjestaj/',
-        'listings'           => '/smjestaj/',
+        // 29.11.2026.: stare adrese vodile su na /smjestaj/ (pretraga, noindex), pa se njihova snaga na Googleu gubila.
+        // Sada vode na indeksirane stranice istog sadržaja.
+        'ponuda'             => '/smjestaj-bihac/',
+        'ponuda-vikendica'   => '/vikendice-na-uni/',
+        'ponuda-apartmana'   => '/apartmani-bihac/',
+        'apartmani'          => '/apartmani-bihac/',
+        'vikendice'          => '/vikendice-na-uni/',
+        'vikendice-bihac'    => '/vikendice-na-uni/',
+        'apartmani-u-bihacu' => '/apartmani-bihac/',
+        'gdje-jesti-u-bihacu' => '/restorani-bihac/',
+        'properties'         => '/smjestaj-bihac/',
+        'property'           => '/smjestaj-bihac/',
+        'listings'           => '/smjestaj-bihac/',
         'blog'               => '/vodic/',
         'novosti'            => '/vodic/',
         'kontakt'            => '/#kontakt',
