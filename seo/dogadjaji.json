@@ -46,6 +46,29 @@
     "link": "https://apartmanibihac.com/2026/11/02/gdje-izaci-u-bihacu-vodic-kroz-barove-i-klubove/"
   },
   {
+    "id": "promocija-knjige-ja-sam-alen-cazin-2026",
+    "pocetak": "2026-12-15",
+    "kraj": "2026-12-15",
+    "vrijeme": "19:00",
+    "mjesto": "Velika sala JU Centar za kulturu i turizam Cazin",
+    "grad": "Cazin",
+    "izvor": "https://krajiski.ba/promocija-knjige-ja-sam-alen-autora-alena-muhica-15-decembra-u-cazinu/",
+    "provjereno": "2026-12-14",
+    "bs": {
+      "naziv": "Promocija knjige „Ja sam Alen“",
+      "opis": "Alen Muhić predstavlja knjigu „Ja sam Alen“ u Velikoj sali CKT-a Cazin. Za autora je ovo susret s rodnim krajem njegove biološke majke."
+    },
+    "en": {
+      "naziv": "Book launch: „Ja sam Alen“",
+      "opis": "Alen Muhić presents his book „Ja sam Alen“ in the main hall of the Centre for Culture and Tourism in Cazin, the home town of his birth mother. In the local language."
+    },
+    "de": {
+      "naziv": "Buchvorstellung „Ja sam Alen“",
+      "opis": "Alen Muhić stellt sein Buch „Ja sam Alen“ im großen Saal des Kultur- und Tourismuszentrums Cazin vor, der Heimatstadt seiner leiblichen Mutter. Auf Bosnisch."
+    },
+    "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
+  },
+  {
     "id": "tamburaski-sastav-bedem-swiss-plus-2026",
     "pocetak": "2026-12-18",
     "kraj": "2026-12-18",
@@ -115,6 +138,29 @@
     "link": "https://apartmanibihac.com/2026/11/16/winter-park-bihac-2026-program-po-danima/"
   },
   {
+    "id": "japanski-filmski-festival-cazin-2026",
+    "pocetak": "2026-12-21",
+    "kraj": "2026-12-23",
+    "vrijeme": "",
+    "mjesto": "JU Centar za kulturu i turizam Cazin",
+    "grad": "Cazin",
+    "izvor": "https://krajiski.ba/cazin-japanski-filmski-festival-od-21-do-23-decembra-otvara-cazimsku-pricu-2026/",
+    "provjereno": "2026-12-14",
+    "bs": {
+      "naziv": "Japanski filmski festival",
+      "opis": "Tri dana projekcija japanskih filmova u organizaciji CKT-a Cazin i Ambasade Japana u BiH. Festival otvara manifestaciju „CaZimska priča 2026“; raspored projekcija bit će objavljen naknadno."
+    },
+    "en": {
+      "naziv": "Japanese film festival",
+      "opis": "Three days of Japanese films organised by the Cazin Centre for Culture and Tourism with the Embassy of Japan. It opens the „CaZimska priča 2026“ winter programme; screening times to be announced."
+    },
+    "de": {
+      "naziv": "Japanisches Filmfestival",
+      "opis": "Drei Tage japanisches Kino, veranstaltet vom Kultur- und Tourismuszentrum Cazin mit der Botschaft Japans. Auftakt der „CaZimska priča 2026“; Vorführzeiten folgen."
+    },
+    "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
+  },
+  {
     "id": "band-harmony-zegar-2026",
     "pocetak": "2026-12-22",
     "kraj": "2026-12-22",
@@ -138,6 +184,29 @@
     "link": "https://apartmanibihac.com/2026/11/16/winter-park-bihac-2026-program-po-danima/"
   },
   {
+    "id": "peda-bajovic-stand-up-cazin-2026",
+    "pocetak": "2026-12-24",
+    "kraj": "2026-12-24",
+    "vrijeme": "20:00",
+    "mjesto": "JU Centar za kulturu i turizam Cazin",
+    "grad": "Cazin",
+    "izvor": "https://krajiski.ba/vecer-vrhunskog-humora-u-cazinu-peda-bajovic-nastupa-u-okviru-cazimske-price/",
+    "provjereno": "2026-12-14",
+    "bs": {
+      "naziv": "Peđa Bajović: „Najbolji’ sat i kusur“",
+      "opis": "Stand-up večer Peđe Bajovića u okviru „CaZimske priče 2026“. Ulaz je besplatan."
+    },
+    "en": {
+      "naziv": "Peđa Bajović stand-up",
+      "opis": "Stand-up comedy show „Najbolji’ sat i kusur“ by Peđa Bajović as part of Cazin's winter programme. Free entry, in the local language."
+    },
+    "de": {
+      "naziv": "Stand-up mit Peđa Bajović",
+      "opis": "Stand-up-Programm „Najbolji’ sat i kusur“ von Peđa Bajović im Rahmen des Winterprogramms in Cazin. Eintritt frei, auf Bosnisch."
+    },
+    "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
+  },
+  {
     "id": "winter-park-bihac-2026",
     "pocetak": "2026-12-24",
     "kraj": "2027-01-01",
@@ -159,6 +228,52 @@
       "opis": "Neun Tage Neujahrsfestival auf dem Stadtplatz mit einem Konzert an jedem Abend, eröffnet von Divlje jagode am 24. Dezember und beendet von Galija am 1. Januar. Veranstalter sind die Stadt Bihać, der Tourismusverband Bihać und das Kulturzentrum Bihać."
     },
     "link": "https://apartmanibihac.com/2026/11/16/winter-park-bihac-2026-program-po-danima/"
+  },
+  {
+    "id": "cazimska-prica-2026-koncerti-gradski-trg",
+    "pocetak": "2026-12-25",
+    "kraj": "2026-12-30",
+    "vrijeme": "20:00",
+    "mjesto": "Gradski trg",
+    "grad": "Cazin",
+    "izvor": "https://krajiski.ba/cazimska-prica-2026-sest-veceri-praznicne-muzike-i-druzenja-na-gradskom-trgu-u-cazinu/",
+    "provjereno": "2026-12-14",
+    "bs": {
+      "naziv": "CaZimska priča 2026: koncerti na Gradskom trgu",
+      "opis": "Šest večeri muzike od 20 sati: Emir Lapsus (25. 12.), Zabranjeno pušenje (26. 12.), TS Bedem (27. 12.), La Music Band (28. 12.), Šerif Konjević (29. 12.) te Meliha Imširović i Sandžak Tapani (30. 12.)."
+    },
+    "en": {
+      "naziv": "Cazin winter festival: concerts on the main square",
+      "opis": "Six evenings of music from 20:00: Emir Lapsus (25 Dec), Zabranjeno pušenje (26 Dec), TS Bedem (27 Dec), La Music Band (28 Dec), Šerif Konjević (29 Dec), Meliha Imširović and Sandžak Tapani (30 Dec)."
+    },
+    "de": {
+      "naziv": "Winterprogramm Cazin: Konzerte auf dem Stadtplatz",
+      "opis": "Sechs Konzertabende ab 20 Uhr: Emir Lapsus (25.12.), Zabranjeno pušenje (26.12.), TS Bedem (27.12.), La Music Band (28.12.), Šerif Konjević (29.12.) sowie Meliha Imširović und Sandžak Tapani (30.12.)."
+    },
+    "link": "https://apartmanibihac.com/2026/11/11/ostrozac-cazin-izlet/"
+  },
+  {
+    "id": "bosanskokrupska-zimska-prica-2026",
+    "pocetak": "2026-12-25",
+    "kraj": "2026-12-31",
+    "vrijeme": "",
+    "mjesto": "Klizalište na Idrinovcu i gradski program",
+    "grad": "Bosanska Krupa",
+    "izvor": "https://krajina.ba/bosanskokrupska-zimska-prica-donosi-sedam-dana-praznicnog-druzenja-muzike-i-zabave/",
+    "provjereno": "2026-12-11",
+    "bs": {
+      "naziv": "Bosanskokrupska zimska priča 2026",
+      "opis": "Sedam dana novogodišnjeg sajma (svaki dan 9–17 sati), koncerata i programa za djecu: Adis Lizalo (25. 12.), Ermin Redžić Bubi (27. 12.), Dadi Redžić (28. 12.), Emir Đulović (29. 12.), Šejla Zonić (30. 12.) i doček uz grupu Na raskršću. Klizalište na Idrinovcu radi od 15. 12. do 15. 1."
+    },
+    "en": {
+      "naziv": "Bosanska Krupa winter festival 2026",
+      "opis": "Seven days of Christmas market (daily 9:00–17:00), concerts and children's activities: Adis Lizalo (25 Dec), Ermin Redžić Bubi (27 Dec), Dadi Redžić (28 Dec), Emir Đulović (29 Dec), Šejla Zonić (30 Dec) and a New Year's Eve party. Outdoor ice rink at Idrinovac from 15 Dec to 15 Jan."
+    },
+    "de": {
+      "naziv": "Wintermarkt Bosanska Krupa 2026",
+      "opis": "Sieben Tage Neujahrsmarkt (täglich 9–17 Uhr), Konzerte und Kinderprogramm: Adis Lizalo (25.12.), Ermin Redžić Bubi (27.12.), Dadi Redžić (28.12.), Emir Đulović (29.12.), Šejla Zonić (30.12.) und Silvesterfeier. Eisbahn am Idrinovac vom 15.12. bis 15.1."
+    },
+    "link": "https://apartmanibihac.com/2026/12/12/bosanskokrupska-zimska-prica-2026-klizaliste-koncerti-bihac/"
   },
   {
     "id": "bihacka-novogodisnja-petica-2026",
